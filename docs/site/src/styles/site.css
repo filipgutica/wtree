@@ -17,3 +17,5 @@ main > section:not(.fg-site-hero) > * { min-width: 0; }
 .links { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); font-size: var(--text-sm); }
 .links a { display: inline-flex; align-items: center; min-height: var(--control-touch); text-decoration: none; }
 .links a:hover { text-decoration: underline; }
+/* The drawer's title already says it. */
+dialog .fg-site-rail__group-label { display: none; }

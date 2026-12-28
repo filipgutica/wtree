@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { Card, CardBody, CardHeader, CardTitle, CodeBlock } from '@filipgutica/react-ui';
-import { Capture, CommandList, SiteHeader, SiteNav, SkipLink } from '@filipgutica/react-ui/site';
+import { Capture, CommandList, SiteHeader, SiteNav } from '@filipgutica/react-ui/site';
 import { captures } from './captures';
 
 const headerLinks = [
@@ -109,7 +109,8 @@ const captions: Readonly<Record<string, ReactNode>> = {
 export default function App() {
   return (
     <>
-      <SkipLink />
+      {/* A plain link, so the page also scrolls back to the start of the content. */}
+      <a className="fg-site-skip" href="#main">Skip to content</a>
       <div className="fg-site-docs">
         <SiteHeader project="wtree" links={headerLinks} />
         <SiteNav label="On this page" groups={sections} />
