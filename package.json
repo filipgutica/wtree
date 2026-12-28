@@ -23,7 +23,7 @@
     "commander": "^12.1.0"
   },
   "devDependencies": {
-    "@types/node": "22.20.7",
+    "@types/node": "22.20.8",
     "tsx": "4.23.15",
     "typescript": "5.9.3"
   }
