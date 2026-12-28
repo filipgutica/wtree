@@ -1,21 +1,12 @@
-@layer base, components, utilities;
-
-@import 'tailwindcss/utilities.css' source(none);
-@import '@filipgutica/ui/theme.css';
-@import '@filipgutica/ui/components.css';
-@import '@filipgutica/ui/themes/graphite-indigo.css';
-@import '@filipgutica/ui/site.css';
+@import '@filipgutica/react-ui/tokens.css';
+@import '@filipgutica/design-system/fonts.css';
+@import '@filipgutica/react-ui/styles.css';
+@import '@filipgutica/react-ui/site.css';
 
 :root { --color-project: #2c7a2f; --color-project-dark: #7fd083; }
-:root.dark { --color-project: #7fd083; --color-project-dark: #7fd083; }
 
 /* The .fg-site-docs shell owns the frame, element base, kbd, legend, footer, and
  * terminal palette. These rules cover only this page's own layout. */
-@layer base {
-  @media (prefers-reduced-motion: no-preference) {
-    html { scroll-behavior: smooth; }
-  }
-}
 main > section:not(.fg-site-hero) { display: grid; gap: var(--space-4); min-width: 0; align-content: start; }
 main > section:not(.fg-site-hero) > * { min-width: 0; }
 .lede { max-width: 56ch; margin-top: calc(-1 * var(--space-2)); color: var(--color-muted); font-size: var(--text-lg); }
@@ -26,3 +17,5 @@ main > section:not(.fg-site-hero) > * { min-width: 0; }
 .links { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); font-size: var(--text-sm); }
 .links a { display: inline-flex; align-items: center; min-height: var(--control-touch); text-decoration: none; }
 .links a:hover { text-decoration: underline; }
+/* The drawer's title already says it. */
+dialog .fg-site-rail__group-label { display: none; }
